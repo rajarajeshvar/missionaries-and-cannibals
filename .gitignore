@@ -1,0 +1,14 @@
+# Python / Backend
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Frontend / Node
+node_modules/
+dist/
+build/
+.env.local
+
+# OS
+.DS_Store
